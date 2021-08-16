@@ -4,7 +4,7 @@ Este arquivo contém as definições do que cada integrante do grupo ficará res
 
 
 # Diagrama (Refeito)
-![Diagrama](https://lh3.google.com/u/0/d/1AQfJgOhOLM10NKIe2GpU2C-7KoN2zliP=w1538-h829)
+![Diagrama](https://github.com/duccl/cardiomyopathy-monograph/blob/main/resources/metodologia.png)
 
 ## Tarefas
 
